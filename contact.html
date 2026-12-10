@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact & Location | Maison Crème Artisan Bakery</title>
+    <meta
+      name="description"
+      content="Visit Maison Crème Bakery in SoHo, New York. View opening hours, interactive Google Maps directions, WhatsApp ordering, or message our pastry team."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> <span>/</span> <span>Contact & Visit</span>
+          </nav>
+          <span class="eyebrow">We’d Love to Hear from You</span>
+          <h1 class="section-title">Visit Our <em>Patisserie</em> or Say Bonjour</h1>
+          <p class="section-subtitle">
+            Planning an event pastry table, custom wedding tier, or corporate breakfast box? Reach out to our SoHo kitchen.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid">
+            <div style="display: grid; gap: 1.25rem">
+              <div class="info-box">
+                <h4>Boutique Address</h4>
+                <p>248 Mercer Rose Lane, SoHo, New York, NY 10012</p>
+              </div>
+              <div class="info-box">
+                <h4>Opening Hours</h4>
+                <p>
+                  Monday – Friday: 7:00 AM – 8:00 PM<br />
+                  Saturday: 7:30 AM – 9:00 PM<br />
+                  Sunday: 8:00 AM – 6:00 PM
+                </p>
+              </div>
+              <div class="info-box">
+                <h4>Direct Concierge</h4>
+                <p>
+                  Phone: <a href="tel:+12125550194" style="color: var(--rose-deep); font-weight: 600">+1 (212) 555-0194</a><br />
+                  Email: <a href="mailto:bonjour@maisoncreme.com" style="color: var(--rose-deep); font-weight: 600">bonjour@maisoncreme.com</a>
+                </p>
+                <div style="margin-top: 1rem">
+                  <a
+                    href="https://wa.me/12125550194?text=Bonjour%20Maison%20Cr%C3%A8me!%20I%20have%20a%20question%20about%20an%20order."
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-whatsapp btn--sm"
+                  >
+                    Chat on WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <form class="form-card" id="contact-form" novalidate>
+              <h2 class="font-serif" style="font-size: 1.85rem; color: var(--choco-deep); margin-bottom: 1.15rem">
+                Send Us a Note
+              </h2>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="cnt-name">Your Name *</label>
+                  <input type="text" id="cnt-name" class="form-control" placeholder="Sophie Martin" required />
+                  <span class="field-error" id="err-cnt-name"></span>
+                </div>
+                <div class="form-field">
+                  <label for="cnt-email">Email Address *</label>
+                  <input type="email" id="cnt-email" class="form-control" placeholder="sophie@example.com" required />
+                  <span class="field-error" id="err-cnt-email"></span>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="cnt-topic">Inquiry Topic</label>
+                  <select id="cnt-topic" class="form-control">
+                    <option value="Custom Cake Consultation">Custom Cake Consultation</option>
+                    <option value="Catering & Event Pastry Box">Catering & Event Pastry Box</option>
+                    <option value="Existing Order Support">Existing Order Support</option>
+                    <option value="General Feedback">General Feedback</option>
+                  </select>
+                </div>
+                <div class="form-field form-field--full">
+                  <label for="cnt-message">Message *</label>
+                  <textarea id="cnt-message" rows="4" class="form-control" placeholder="Tell us about your occasion, guest count, or question..." required></textarea>
+                  <span class="field-error" id="err-cnt-message"></span>
+                </div>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg btn--full" style="margin-top: 1.25rem">
+                Send Message
+              </button>
+              <div class="form-feedback" id="contact-feedback" role="status"></div>
+            </form>
+          </div>
+
+          <!-- Google Maps Integration -->
+          <div class="map-wrapper" aria-label="Maison Crème Bakery Google Maps Location">
+            <iframe
+              title="Maison Crème Bakery Location in SoHo New York"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=SoHo,New+York,NY+10012&output=embed"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        window.BakeryUI.initShared();
+        window.BakeryPages.initContactPage();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Cake Studio | Maison Crème Artisan Bakery</title>
+    <meta
+      name="description"
+      content="Design your custom celebration or wedding cake online: choose tier size, artisan flavor, floral or ganache design, dietary options, and handwritten cake message."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> <span>/</span> <span>Custom Cake Studio</span>
+          </nav>
+          <span class="eyebrow">Bespoke Patisserie</span>
+          <h1 class="section-title">Design Your <em>Custom</em> Celebration Cake</h1>
+          <p class="section-subtitle">
+            Crafted to order for birthdays, anniversaries, baby showers, and intimate weddings. Watch your design and pricing update live.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="builder-layout">
+            <form class="form-card" id="custom-cake-form" novalidate>
+              <h2 class="font-serif" style="font-size: 1.9rem; color: var(--choco-deep); margin-bottom: 1.25rem">
+                Customize Your Creation
+              </h2>
+
+              <div class="form-grid">
+                <div class="form-field form-field--full">
+                  <label for="cake-size">1. Cake Size & Servings</label>
+                  <select id="cake-size" class="form-control"></select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="cake-flavor">2. Sponge & Filling Flavor</label>
+                  <select id="cake-flavor" class="form-control"></select>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="cake-design">3. Patisserie Design Style</label>
+                  <select id="cake-design" class="form-control"></select>
+                </div>
+
+                <div class="form-field">
+                  <label for="cake-dietary">4. Dietary Preference</label>
+                  <select id="cake-dietary" class="form-control"></select>
+                </div>
+
+                <div class="form-field">
+                  <label for="cake-date">5. Celebration Date *</label>
+                  <input type="date" id="cake-date" class="form-control" required />
+                  <span class="field-error" id="cake-date-error"></span>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="cake-message">6. Handwritten Cake Inscription (Optional)</label>
+                  <input
+                    type="text"
+                    id="cake-message"
+                    class="form-control"
+                    maxlength="45"
+                    placeholder="e.g., Joyeux Anniversaire Elena!"
+                  />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="cake-notes">7. Color Palette or Florals Note (Optional)</label>
+                  <textarea
+                    id="cake-notes"
+                    rows="3"
+                    class="form-control"
+                    placeholder="Share pastel color accents, ribbon preferences, or allergy instructions..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.5rem">
+                <button type="submit" class="btn btn--primary btn--lg" style="flex: 1 1 220px">
+                  Add Custom Cake to Bag
+                </button>
+                <a href="#" id="custom-cake-whatsapp" target="_blank" rel="noopener" class="btn btn-whatsapp btn--lg">
+                  Send Spec on WhatsApp
+                </a>
+              </div>
+            </form>
+
+            <aside class="cake-preview-card" aria-label="Live custom cake summary">
+              <div class="cake-preview-visual">
+                <img id="preview-cake-img" src="assets/images/custom-cake-showcase.jpg" alt="Custom cake style preview" />
+                <div class="cake-message-badge" id="preview-cake-message">“Your Custom Inscription”</div>
+              </div>
+              <div class="cake-summary-body">
+                <h3 class="font-serif" style="font-size: 1.6rem; color: var(--choco-deep); margin-bottom: 0.75rem">
+                  Bespoke Summary
+                </h3>
+                <div class="summary-row"><span>Size</span><strong id="sum-size">—</strong></div>
+                <div class="summary-row"><span>Flavor</span><strong id="sum-flavor">—</strong></div>
+                <div class="summary-row"><span>Design</span><strong id="sum-design">—</strong></div>
+                <div class="summary-row"><span>Dietary</span><strong id="sum-dietary">—</strong></div>
+                <div class="summary-row"><span>Date</span><strong id="sum-date">—</strong></div>
+                <div class="summary-row" style="border-bottom: none; padding-top: 0.9rem; font-size: 1.15rem">
+                  <strong>Estimated Total</strong>
+                  <strong class="font-serif" style="font-size: 1.75rem; color: var(--rose-deep)" id="sum-total">$0.00</strong>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        window.BakeryUI.initShared();
+        window.BakeryPages.initCustomCake();
+      });
+    </script>
+  </body>
+</html>

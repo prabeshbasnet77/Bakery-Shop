@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart & Checkout | Maison Crème Artisan Bakery</title>
+    <meta
+      name="description"
+      content="Review your freshly baked pastries, adjust quantities, enter delivery details, and complete your Maison Crème order with Cash on Delivery or online payment."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a> <span>/</span> <span>Cart & Checkout</span>
+          </nav>
+          <h1 class="section-title">Your Pastry Bag & <em>Checkout</em></h1>
+          <p class="section-subtitle">
+            Complimentary local chilled delivery on orders over $50, or pick up warm from our SoHo bakery counter.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div id="cart-active-workspace" class="checkout-layout">
+            <div style="display: grid; gap: 2rem">
+              <!-- Cart Items -->
+              <div>
+                <h2 class="font-serif" style="font-size: 1.85rem; color: var(--choco-deep); margin-bottom: 1rem">
+                  1. Selected Treats
+                </h2>
+                <div id="cart-items-list" style="display: grid; gap: 1rem"></div>
+              </div>
+
+              <!-- Checkout Form -->
+              <form class="form-card" id="checkout-form" novalidate>
+                <h2 class="font-serif" style="font-size: 1.85rem; color: var(--choco-deep); margin-bottom: 1.2rem">
+                  2. Delivery & Payment Details
+                </h2>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.35rem">
+                  <label class="payment-option is-selected" style="flex: 1 1 200px">
+                    <input type="radio" name="fulfillment" value="delivery" checked />
+                    <div>
+                      <strong style="display: block; font-size: 0.92rem">Chilled Local Delivery</strong>
+                      <span style="font-size: 0.78rem; color: var(--choco-muted)">$4.95 (Free over $50)</span>
+                    </div>
+                  </label>
+                  <label class="payment-option" style="flex: 1 1 200px">
+                    <input type="radio" name="fulfillment" value="pickup" />
+                    <div>
+                      <strong style="display: block; font-size: 0.92rem">Boutique Pickup</strong>
+                      <span style="font-size: 0.78rem; color: var(--choco-muted)">Free · 248 Mercer Rose Lane</span>
+                    </div>
+                  </label>
+                </div>
+
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="chk-name">Full Name *</label>
+                    <input type="text" id="chk-name" class="form-control" placeholder="Clara Vance" required />
+                    <span class="field-error" id="err-chk-name"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="chk-phone">Phone Number *</label>
+                    <input type="tel" id="chk-phone" class="form-control" placeholder="+1 (212) 555-0148" required />
+                    <span class="field-error" id="err-chk-phone"></span>
+                  </div>
+
+                  <div class="form-field form-field--full" id="delivery-address-wrap">
+                    <label for="chk-address">Delivery Street Address & Apt *</label>
+                    <input
+                      type="text"
+                      id="chk-address"
+                      class="form-control"
+                      placeholder="142 Greene Street, Apt 4B, New York, NY"
+                    />
+                    <span class="field-error" id="err-chk-address"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="chk-slot">Preferred Window</label>
+                    <select id="chk-slot" class="form-control">
+                      <option value="Morning (8:00 AM – 11:00 AM)">Morning (8:00 AM – 11:00 AM)</option>
+                      <option value="Midday (11:30 AM – 2:30 PM)">Midday (11:30 AM – 2:30 PM)</option>
+                      <option value="Afternoon (3:00 PM – 6:30 PM)">Afternoon (3:00 PM – 6:30 PM)</option>
+                    </select>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="chk-notes">Order or Gift Notes</label>
+                    <input
+                      type="text"
+                      id="chk-notes"
+                      class="form-control"
+                      placeholder="Ring doorbell, include birthday candles..."
+                    />
+                  </div>
+                </div>
+
+                <div style="margin-top: 1.5rem">
+                  <span class="option-label">3. Payment Option</span>
+                  <div class="payment-options">
+                    <div class="payment-option is-selected" data-pay-option="cod" role="button" tabindex="0">
+                      <div>
+                        <strong style="display: block; font-size: 0.94rem">Cash on Delivery</strong>
+                        <span style="font-size: 0.78rem; color: var(--choco-muted)">Pay upon arrival or pickup</span>
+                      </div>
+                    </div>
+                    <div class="payment-option" data-pay-option="online" role="button" tabindex="0">
+                      <div>
+                        <strong style="display: block; font-size: 0.94rem">Online Payment</strong>
+                        <span style="font-size: 0.78rem; color: var(--choco-muted)">Card / Digital Pay (Demo integration)</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    id="online-payment-fields"
+                    class="form-grid"
+                    style="display: none; margin-top: 1rem; padding: 1rem; border-radius: var(--radius-md); background: var(--bg-cream); border: 1px solid var(--border-light)"
+                  >
+                    <div class="form-field form-field--full">
+                      <label for="chk-card-number">Card Number (Simulated Checkout)</label>
+                      <input type="text" id="chk-card-number" class="form-control" placeholder="4242 4242 4242 4242" maxlength="19" />
+                    </div>
+                    <div class="form-field">
+                      <label for="chk-card-expiry">Expiry (MM/YY)</label>
+                      <input type="text" id="chk-card-expiry" class="form-control" placeholder="09/28" maxlength="5" />
+                    </div>
+                    <div class="form-field">
+                      <label for="chk-card-cvc">CVC</label>
+                      <input type="text" id="chk-card-cvc" class="form-control" placeholder="123" maxlength="4" />
+                    </div>
+                    <div class="form-field form-field--full">
+                      <span class="field-error" id="err-chk-card"></span>
+                      <span style="font-size: 0.76rem; color: var(--choco-muted)">
+                        Subject to live payment gateway integration — demo validation only; no real payment is processed.
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--lg btn--full" style="margin-top: 1.75rem">
+                  Place Bakery Order
+                </button>
+              </form>
+            </div>
+
+            <!-- Order Summary Sidebar -->
+            <aside class="form-card" style="position: sticky; top: calc(var(--header-height) + 1.5rem)">
+              <h3 class="font-serif" style="font-size: 1.65rem; color: var(--choco-deep); margin-bottom: 1rem">
+                Order Summary
+              </h3>
+
+              <form id="promo-form" style="display: flex; gap: 0.5rem; margin-bottom: 0.5rem">
+                <label for="promo-code-input" class="sr-only">Promo Code</label>
+                <input
+                  type="text"
+                  id="promo-code-input"
+                  class="form-control"
+                  placeholder="Promo code (try SWEET10)"
+                  style="padding: 0.65rem 0.9rem"
+                />
+                <button type="submit" class="btn btn--secondary btn--sm">Apply</button>
+              </form>
+              <div class="form-feedback" id="promo-feedback" style="margin-top: 0; margin-bottom: 0.75rem"></div>
+
+              <div id="cart-summary-box"></div>
+
+              <div class="info-box" style="margin-top: 1.25rem; background: var(--bg-blush-soft)">
+                <p style="font-size: 0.84rem; color: var(--choco-primary)">
+                  <strong>Freshness Guarantee:</strong> All pastries are boxed with food-safe parchment and insulated cooling packs.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Order Confirmation Screen -->
+          <div id="order-confirmation-section" style="display: none"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        window.BakeryUI.initShared();
+        window.BakeryPages.initCartPage();
+      });
+    </script>
+  </body>
+</html>

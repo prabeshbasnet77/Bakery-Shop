@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Crème | Artisan Bakery & Patisserie — Freshly Baked Happiness</title>
+    <meta
+      name="description"
+      content="Maison Crème is a modern artisan bakery and patisserie crafting celebration cakes, 72-hour butter croissants, pastel cupcakes, brioche donuts, sourdough bread, and specialty beverages daily."
+    />
+    <meta property="og:title" content="Maison Crème | Freshly Baked Happiness, Every Single Day." />
+    <meta property="og:description" content="Order handcrafted cakes, French pastries, sourdough, and bespoke celebration tiers online for same-day delivery." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" aria-label="Welcome to Maison Crème">
+        <img
+          src="assets/images/hero-bakery.jpg"
+          alt="Sunlit artisan bakery counter filled with golden croissants, berry layer cake, and fresh sourdough"
+          class="hero-bg"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="hero-pill">Small-Batch Patisserie · SoHo, New York</div>
+          <h1 class="hero-title">Freshly Baked <em>Happiness</em>, Every Single Day.</h1>
+          <p class="hero-desc">
+            From 72-hour Normandy butter croissants to delicate pastel celebration cakes and stone-milled sourdough, every creation leaves our ovens warm each dawn using organic farm cream, free-range eggs, and Belgian chocolate.
+          </p>
+          <div class="hero-ctas">
+            <a href="shop.html" class="btn btn--rose btn--lg">Explore Our Menu</a>
+            <a href="cart.html" class="btn btn--ghost btn--lg">Order Now</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">5:30 AM</div>
+              <div class="hero-stat-label">First Oven Batch Daily</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">100%</div>
+              <div class="hero-stat-label">Cultured Normandy Butter</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">4.9 ★</div>
+              <div class="hero-stat-label">1,800+ Happy Patrons</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Strip -->
+      <section class="section" style="padding-block: 2.75rem" aria-label="Bakery Categories">
+        <div class="container">
+          <div class="category-strip" id="home-categories-grid"></div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="section section--alt" id="featured">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div>
+              <span class="eyebrow">Morning Showcase</span>
+              <h2 class="section-title">Featured <em>Patisserie</em> Creations</h2>
+              <p class="section-subtitle">
+                Seasonal favorites hand-finished by our pastry chefs and ready for chilled same-day delivery or boutique pickup.
+              </p>
+            </div>
+            <a href="shop.html" class="btn btn--secondary">View Full Menu →</a>
+          </div>
+          <div class="products-grid" id="featured-products-grid"></div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media" data-reveal>
+              <div class="about-image-frame">
+                <img
+                  src="assets/images/about-atelier.jpg"
+                  alt="Maison Crème patisserie display counter and artisan bakery kitchen"
+                  loading="lazy"
+                />
+              </div>
+              <div class="about-float-card">
+                <strong>Since 2016</strong>
+                <span>Crafting European-style pastries & heirloom sourdough in SoHo</span>
+              </div>
+            </div>
+
+            <div data-reveal>
+              <span class="eyebrow">Our Bakery Story</span>
+              <h2 class="section-title">Rooted in <em>Tradition</em>, Baked with Warmth</h2>
+              <p style="margin-top: 1rem; color: var(--choco-muted)">
+                Maison Crème began with a single copper deck oven, a 12-year-old wild sourdough starter, and an obsession with honest ingredients. Every morning before sunrise, our bakers laminate French butter into flaky dough, simmer fresh orchard berries for cake compotes, and temper single-origin chocolate by hand.
+              </p>
+              <div class="about-pillars">
+                <div class="about-pillar">
+                  <h4>Stone-Milled Grain</h4>
+                  <p>Unbleached organic flour from regional heritage farms.</p>
+                </div>
+                <div class="about-pillar">
+                  <h4>Zero Shortcuts</h4>
+                  <p>72-hour cold fermentation & real Madagascar vanilla bean.</p>
+                </div>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.9rem">
+                <a href="shop.html" class="btn btn--primary">Taste the Craft</a>
+                <a href="contact.html" class="btn btn--secondary">Visit Our Bakery</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers -->
+      <section class="section section--blush" id="best-sellers">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div>
+              <span class="eyebrow">Patron Favorites</span>
+              <h2 class="section-title">Our Most-Loved <em>Best Sellers</em></h2>
+              <p class="section-subtitle">
+                The cakes, croissants, and cookies our neighborhood orders again and again.
+              </p>
+            </div>
+            <a href="shop.html?category=Cakes" class="btn btn--secondary">Shop Celebration Cakes →</a>
+          </div>
+          <div class="products-grid" id="bestsellers-grid"></div>
+        </div>
+      </section>
+
+      <!-- Bespoke Custom Cake Banner -->
+      <section class="section" style="padding-block: 2rem">
+        <div class="container">
+          <div class="custom-banner" data-reveal>
+            <div class="custom-banner-body">
+              <span class="eyebrow">Bespoke Cake Studio</span>
+              <h2 class="section-title">Dreaming of a <em>Custom</em> Celebration Cake?</h2>
+              <p>
+                Choose your tier size, artisan sponge flavor, botanical buttercream finish, dietary preferences, and custom handwritten plaque inscription in minutes.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.85rem">
+                <a href="custom-cake.html" class="btn btn--rose btn--lg">Design Your Cake</a>
+                <a href="contact.html" class="btn btn--ghost">Consult a Pastry Chef</a>
+              </div>
+            </div>
+            <div class="custom-banner-media">
+              <img
+                src="assets/images/custom-cake-showcase.jpg"
+                alt="Pastel tiered celebration cake decorated with flowers"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section class="section section--alt" id="why-choose-us">
+        <div class="container">
+          <div class="section-header section-header--center" data-reveal>
+            <span class="eyebrow">The Maison Crème Promise</span>
+            <h2 class="section-title">Why Patrons <em>Choose Us</em></h2>
+            <p class="section-subtitle">
+              Every detail—from local dairy sourcing to ribbon-tied insulated delivery boxes—is designed to delight.
+            </p>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card" data-reveal>
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <h3>Fresh Ingredients</h3>
+              <p>Organic orchard fruit, AOP Normandy butter, Belgian chocolate, and zero artificial preservatives.</p>
+            </article>
+
+            <article class="feature-card" data-reveal>
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <h3>Handmade with Love</h3>
+              <p>Piped, laminated, and hand-scored in small batches each dawn by classically trained pastry chefs.</p>
+            </article>
+
+            <article class="feature-card" data-reveal>
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+              <h3>Quality Guaranteed</h3>
+              <p>Every cake and pastry box is inspected for flavor balance, crumb tenderness, and picture-perfect presentation.</p>
+            </article>
+
+            <article class="feature-card" data-reveal>
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="1" y="3" width="15" height="13"/>
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                  <circle cx="5.5" cy="18.5" r="2.5"/>
+                  <circle cx="18.5" cy="18.5" r="2.5"/>
+                </svg>
+              </div>
+              <h3>Fast Delivery</h3>
+              <p>Chilled courier vans keep buttercream pristine and pastries crisp—delivered within 2 hours across the city.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews -->
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-header section-header--center" data-reveal>
+            <span class="eyebrow">Sweet Words</span>
+            <h2 class="section-title">Loved by <em>Pastry Enthusiasts</em></h2>
+            <p class="section-subtitle">
+              Real notes from birthdays, bridal mornings, and everyday coffee stops at Maison Crème.
+            </p>
+          </div>
+          <div class="reviews-grid" id="reviews-grid"></div>
+        </div>
+      </section>
+
+      <!-- Bakery & Instagram Gallery -->
+      <section class="section section--beige" id="gallery">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <div>
+              <span class="eyebrow">@maisoncreme.bakery</span>
+              <h2 class="section-title">Fresh from Our <em>Instagram</em> & Kitchen</h2>
+              <p class="section-subtitle">
+                Tap any frame to take a closer look at today’s cakes, pastries, and seasonal bakes.
+              </p>
+            </div>
+            <a href="shop.html" class="btn btn--primary">Order Today’s Bakes</a>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section class="section section--alt" id="newsletter">
+        <div class="container">
+          <div class="newsletter-box" data-reveal>
+            <span class="eyebrow" style="background: rgba(255,253,249,0.7)">Join the Pastry Club</span>
+            <h2 class="section-title">Get <em>10% Off</em> Your First Box & Seasonal Drops</h2>
+            <p class="section-subtitle" style="margin-inline: auto">
+              Receive early invitations to weekend tartlet menus, holiday cake pre-orders, and subscriber-only treats.
+            </p>
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <label for="newsletter-email" class="sr-only">Email Address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                placeholder="Enter your email address..."
+                required
+              />
+              <button type="submit" class="btn btn--primary">Subscribe Now</button>
+            </form>
+            <div class="form-feedback" id="newsletter-feedback" role="status"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/pages.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        window.BakeryUI.initShared();
+        window.BakeryPages.initHome();
+      });
+    </script>
+  </body>
+</html>

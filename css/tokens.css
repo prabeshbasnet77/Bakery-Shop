@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Maison Crème — Design System Tokens
+   Warm Cream, Beige, Chocolate Brown, Soft Pink & Pastel Palette
+   ========================================================================== */
+
+:root {
+  /* Surface & Background Colors */
+  --bg-cream: #faf5ee;
+  --bg-ivory: #fffdf9;
+  --bg-beige: #efe4d6;
+  --bg-sand: #e5d5c1;
+  --bg-blush: #f9e6e8;
+  --bg-blush-soft: #fdf2f3;
+  --bg-pistachio: #e4ecde;
+  --bg-butter: #fbf0d9;
+
+  /* Brand & Accent Colors */
+  --choco-deep: #2b180e;
+  --choco-primary: #472818;
+  --choco-medium: #6b4634;
+  --choco-muted: #826252;
+  --rose-accent: #c67683;
+  --rose-deep: #a85a68;
+  --pink-pastel: #efb8c0;
+  --gold-accent: #c79553;
+  --sage-accent: #6c8464;
+
+  /* Semantic Colors */
+  --success: #3e7b56;
+  --success-bg: #eaf5ee;
+  --warning: #b9752b;
+  --error: #b8424b;
+  --error-bg: #fcebec;
+
+  /* Borders */
+  --border-light: rgba(71, 40, 24, 0.1);
+  --border-medium: rgba(71, 40, 24, 0.18);
+  --border-rose: rgba(198, 118, 131, 0.35);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Shadows */
+  --shadow-xs: 0 2px 8px rgba(43, 24, 14, 0.05);
+  --shadow-sm: 0 6px 20px rgba(43, 24, 14, 0.06);
+  --shadow-md: 0 14px 36px rgba(43, 24, 14, 0.09);
+  --shadow-lg: 0 24px 56px rgba(43, 24, 14, 0.14);
+  --shadow-pink: 0 12px 28px rgba(198, 118, 131, 0.22);
+
+  /* Border Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  /* Layout & Transitions */
+  --container-max: 1240px;
+  --header-height: 82px;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-smooth);
+  --transition-base: 320ms var(--ease-smooth);
+  --transition-slow: 600ms var(--ease-smooth);
+}
